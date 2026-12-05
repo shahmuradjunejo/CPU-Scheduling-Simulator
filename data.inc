@@ -1,0 +1,26 @@
+; data.inc - OUR OWN INCLUDE FILE: EXTERN declarations for data in data.asm
+EXTERN procList:PCB
+EXTERN workList:PCB
+EXTERN procCount:DWORD
+EXTERN quantumV:DWORD
+EXTERN doneBits:DWORD
+EXTERN addedBits:DWORD
+EXTERN ganttArr:DWORD
+EXTERN ganttLen:DWORD
+EXTERN totalWait:DWORD
+EXTERN totalTat:DWORD
+EXTERN resultMat:DWORD
+EXTERN algoNames:BYTE
+EXTERN lastAlgo:DWORD
+EXTERN compareDone:DWORD
+EXTERN rqueue:DWORD
+EXTERN qHead:DWORD
+EXTERN qTail:DWORD
+EXTERN qCount:DWORD
+EXTERN seedVal:SEEDU
+EXTERN cursorPos:COORD
+EXTERN fileBuf:BYTE
+EXTERN fileMagic:BYTE
+EXTERN procFileName:BYTE
+EXTERN avgReal:REAL4
+EXTERN hundred:REAL4
